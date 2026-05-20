@@ -2561,7 +2561,7 @@ get_session_desktop_names (ScdmSession *self)
         gchar *desktop_names = NULL;
 
         if (self->selected_program != NULL) {
-                return g_strdup ("GNOME-Greeter:GNOME");
+                return g_strdup ("Scarecrow-Greeter:Scarecrow");
         }
 
         filename = g_strdup_printf ("%s.desktop", get_session_name (self));
